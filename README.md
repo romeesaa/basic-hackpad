@@ -1,5 +1,5 @@
 # basic-hack pad
-started this project as my introduction to electronic. however i was just too confused like nothing made sense at all so i quit for a while then after making a blinky board i kind of got the gist of things are
+started this project as my introduction to electronics. however i was just too confused like nothing made sense at all so i quit for a while then after making a blinky board i kind of got the gist of things are
 continued with my project again. I am still unsure of how to add a custom shape that up to the standards of DRC :( (idk why it hates me) ugh if anyone reading this can help me please do!!!
 again I used a multiple guide.
 
@@ -30,6 +30,4 @@ I hope this project gets approved cause I spent like over 6 hours on it 🙏.
 2) making a schematic
 3) never give up never what?
 
-# bom 
-i dont think i want the parts for this until i get a 3d printer :)
-so no bom !!
+
